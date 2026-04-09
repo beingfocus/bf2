@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BEING FOCUS | The Zen-Futurist Protocol</title>
+    <style>
+        :root {
+            --bg: #050505;
+            --accent: #FF0033; /* Strategic Crimson */
+            --text: #FFFFFF;
+            --dim: #666666;
+        }
+
+        body {
+            background-color: var(--bg);
+            color: var(--text);
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            margin: 0;
+            overflow-x: hidden;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        /* Ambient Background Glows */
+        .ambient-light {
+            position: fixed;
+            width: 80vw;
+            height: 80vh;
+            background: radial-gradient(circle, rgba(255, 0, 51, 0.05) 0%, transparent 70%);
+            top: -10vh;
+            z-index: -1;
+            filter: blur(100px);
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1400px;
+            padding: 0 5vw;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        /* THE MASSIVE BRAND NAME */
+        .brand-name {
+            font-size: clamp(4rem, 18vw, 16rem); /* Extremely large and responsive */
+            font-weight: 900;
+            line-height: 0.85;
+            text-transform: uppercase;
+            letter-spacing: -0.06em;
+            margin: 0;
+        }
+
+        .brand-name span {
+            display: block;
+        }
+
+        /* THE HIGHLIGHTED WORD */
+        .highlight {
+            color: var(--accent);
+            text-shadow: 0 0 50px rgba(255, 0, 51, 0.4);
+            animation: focus-glow 4s infinite ease-in-out;
+        }
+
+        @keyframes focus-glow {
+            0%, 100% { opacity: 1; text-shadow: 0 0 40px rgba(255, 0, 51, 0.4); }
+            50% { opacity: 0.8; text-shadow: 0 0 80px rgba(255, 0, 51, 0.7); }
+        }
+
+        .hero-sub {
+            margin-top: 40px;
+            font-size: 1.2rem;
+            color: var(--dim);
+            max-width: 600px;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+        }
+
+        /* STATS BAR - MINIMALIST */
+        .stats-bar {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            width: 100%;
+            border-top: 1px solid #222;
+            border-bottom: 1px solid #222;
+            margin-top: 5vh;
+        }
+
+        .stat-item {
+            padding: 60px 20px;
+            text-align: center;
+            border-right: 1px solid #222;
+        }
+
+        .stat-item:last-child { border-right: none; }
+
+        .stat-num {
+            display: block;
+            font-size: 3rem;
+            font-weight: 700;
+            color: var(--accent);
+        }
+
+        .stat-label {
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--dim);
+        }
+
+        /* CTA BUTTON - HEADSPACE STYLE PILL */
+        .cta-pill {
+            margin-top: 60px;
+            background: var(--accent);
+            color: white;
+            padding: 25px 80px;
+            border-radius: 100px;
+            text-decoration: none;
+            font-weight: 800;
+            font-size: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 0.2em;
+            transition: 0.4s cubic-bezier(0.2, 1, 0.3, 1);
+        }
+
+        .cta-pill:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 40px rgba(255, 0, 51, 0.5);
+            background: white;
+            color: var(--bg);
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="ambient-light"></div>
+
+    <div class="container">
+        <section class="hero">
+            <h1 class="brand-name">
+                <span>BEING</span>
+                <span class="highlight">FOCUS</span>
+            </h1>
+            
+            <p class="hero-sub">
+                The 8-second attention span is a choice. <br>
+                Reclaim your human edge.
+            </p>
+
+            <a href="#" class="cta-pill">Initiate Protocol</a>
+
+            <div class="stats-bar">
+                <div class="stat-item">
+                    <span class="stat-num">08s</span>
+                    <span class="stat-label">Human Baseline</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-num">150+</span>
+                    <span class="stat-label">Daily Intrusion</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-num">123%</span>
+                    <span class="stat-label">Symptom Surge</span>
+                </div>
+            </div>
+        </section>
+    </div>
+
+</body>
+</html>
